@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms horus_eye_visualizer_reentrancy_blocked
+#print axioms horus_eye_visualizer_underpaid_rejected
+#print axioms horus_eye_visualizer_zero_owner_rejected
+#print axioms horus_eye_visualizer_mint_preserves_cap
+#print axioms horus_eye_visualizer_mint_conserves_supply_diff
+end LeanVerify
